@@ -1,0 +1,10 @@
+#!/bin/bash
+set -a
+source .env
+set +a
+
+python3 ./integration-demo.py \
+  --target "$DIODE_TARGET"  \
+  --app-name Vcenter.Import \
+  --app-version 1 \
+  ./vcenter-data.json

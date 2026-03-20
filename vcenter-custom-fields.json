@@ -1,0 +1,115 @@
+{
+  "stream": "latest",
+  "entities": [
+    {
+      "timestamp": "2026-02-08T11:55:54.075358Z",
+      "custom_field": {
+        "type": "text",
+        "name": "vcenter_vm_uuid",
+        "label": "vCenter VM UUID",
+        "description": "Unique identifier for the virtual machine in vCenter",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "virtualization.virtualmachine"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-08T11:55:54.075414Z",
+      "custom_field": {
+        "type": "text",
+        "name": "vcenter_datastore_name",
+        "label": "vCenter Datastore Name",
+        "description": "Name of the vCenter datastore where the virtual disk is stored",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "virtualization.virtualdisk"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-08T11:55:54.075447Z",
+      "custom_field": {
+        "type": "text",
+        "name": "vcenter_vmdk_path",
+        "label": "vCenter VMDK Path",
+        "description": "Full file path to the VMDK file in the datastore",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "virtualization.virtualdisk"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-08T11:55:54.075466Z",
+      "custom_field": {
+        "type": "text",
+        "name": "vcenter_host_moid",
+        "label": "vCenter Host MOID",
+        "description": "Managed Object ID (MOID) of the ESXi host in vCenter",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "dcim.device"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-08T11:55:54.075486Z",
+      "custom_field": {
+        "type": "text",
+        "name": "vcenter_cluster_moid",
+        "label": "vCenter Cluster MOID",
+        "description": "Managed Object ID (MOID) of the cluster in vCenter",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "virtualization.cluster"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-08T11:55:54.075501Z",
+      "custom_field": {
+        "type": "text",
+        "name": "vcenter_datacenter",
+        "label": "vCenter Datacenter",
+        "description": "Name of the vSphere datacenter containing this object",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "dcim.device",
+          "virtualization.virtualmachine"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-08T11:55:54.075530Z",
+      "manufacturer": {
+        "name": "VMware",
+        "tags": [
+          {
+            "name": "vmware"
+          },
+          {
+            "name": "vcenter"
+          },
+          {
+            "name": "discovered"
+          }
+        ]
+      }
+    }
+  ],
+  "id": "fa7b8477-8211-4ad8-bb46-b0c6ad6175e2",
+  "producer_app_name": "vcenter_worker/nbl-vmware-vcenter",
+  "sdk_name": "diode-sdk-python-dry-run",
+  "sdk_version": "1.9.0",
+  "metadata": {
+    "policy_name": "vmware_vcenter_worker_1",
+    "worker_backend": "nbl-vmware-vcenter"
+  }
+}
